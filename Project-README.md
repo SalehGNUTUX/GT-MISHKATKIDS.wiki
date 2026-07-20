@@ -143,11 +143,16 @@ GT-MISHKATKIDS/        # جذر المستودع
 - [`docs/audio-pronunciation.md`](audio-pronunciation) — نظامُ الصوتِ والنطقِ وترتيبُ التشكيل.
 - [`docs/piper-tts-guide.md`](piper-tts-guide) — **دليلُ Piper TTS الشامل** (الإعداد · اللغات · إصلاحُ النطق · التوليدُ التفاضليّ · الحدود) — مرجعٌ للمطوّرين.
 - [`docs/pitfalls-and-solutions.md`](pitfalls-and-solutions) — **سجلُّ الحالاتِ والحلول** (العَرَض ← الجذر ← الحلّ ← الموضع).
+- [`docs/lessons-learned.md`](lessons-learned) — **دروسٌ مستخلَصة** من تجربةِ بناءِ المشروع.
 - [`docs/packaging.md`](packaging) — التحزيمُ والإصدار (AppImage · DEB · RPM · APK).
 - [`docs/content-format.md`](content-format) — تنسيق المحتوى ونموذج الشفاء.
 - [`docs/PLAN.md`](PLAN) — خطّةُ الإصداراتِ الحيّة.
 - [`docs/CREDITS.md`](CREDITS) — نسبة الفضل والرخص.
 - [`CHANGELOG.md`](CHANGELOG) — سجلُّ التغييراتِ لكلِّ إصدار.
+
+---
+
+> 📖 **كلُّ هذه الوثائقِ منشورةٌ أيضًا في [ويكي المستودع](https://github.com/SalehGNUTUX/GT-MISHKATKIDS/wiki)** — مرآةٌ مولَّدةٌ من `docs/` عبرَ `bash GT-MK/tools/publish-wiki.sh`.
 
 ---
 
