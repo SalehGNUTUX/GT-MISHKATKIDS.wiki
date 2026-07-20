@@ -138,7 +138,7 @@ GT-MISHKATKIDS/        # جذر المستودع
 ---
 
 ## 📄 الوثائق
-- [`docs/README.md`](README) — فهرسُ الوثائق.
+- [`docs/README.md`](Home) — فهرسُ الوثائق.
 - [`docs/architecture.md`](architecture) — المرجع التقنيّ الحيّ (القرارات والمكوّنات).
 - [`docs/audio-pronunciation.md`](audio-pronunciation) — نظامُ الصوتِ والنطقِ وترتيبُ التشكيل.
 - [`docs/piper-tts-guide.md`](piper-tts-guide) — **دليلُ Piper TTS الشامل** (الإعداد · اللغات · إصلاحُ النطق · التوليدُ التفاضليّ · الحدود) — مرجعٌ للمطوّرين.
